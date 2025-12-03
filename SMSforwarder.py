@@ -4,8 +4,8 @@ import datetime
 import os.path
 import time
 
-interV = 15  # Script repeat interval in seconds
-looper = False  # variable for deciding looping mechanisam
+interV = 5  # Script repeat interval in seconds
+looper = True  # variable for deciding looping mechanisam
 print(f"Welcome to SMS Forwarder v:1.1 by")
 print('''
 
